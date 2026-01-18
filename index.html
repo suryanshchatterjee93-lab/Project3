@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultimate Motors - Showroom</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff0000, #ff8800);
+      padding: 25px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 40px;
+    }
+
+    a.card {
+      background: #1a1a1a;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+      text-decoration: none;
+      color: white;
+      border: 2px solid transparent;
+      display: block;
+    }
+
+    a.card:hover {
+      transform: translateY(-10px);
+      border-color: #ff6600;
+      box-shadow: 0 0 20px rgba(255,100,0,0.6);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 20px;
+    }
+
+    .price {
+      color: #ff6600;
+      font-size: 22px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>ULTIMATE MOTORS</header>
+
+<div class="container">
+
+  <a href="car1.html" class="card">
+    <img src="car1.jpeg">
+    <div class="info">
+      <h2>Falcon GT</h2>
+      <p class="price">₹12,50,000</p>
+    </div>
+  </a>
+
+  <a href="bike1.html" class="card">
+    <img src="bike1.jpeg">
+    <div class="info">
+      <h2>SpeedX 200</h2>
+      <p class="price">₹85,000</p>
+    </div>
+  </a>
+
+</div>
+
+</body>
+</html>
